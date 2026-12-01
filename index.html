@@ -3,409 +3,194 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Reza Tech</title>
-    <!-- Bootstrap 5 CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
+    <meta
+      name="description"
+      content="A studio index of worlds, visual systems, playbooks, and creative frameworks by RezgariTech."
     />
-    <!-- Bootstrap Icons -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-      rel="stylesheet"
-    />
-    <!-- Google Fonts -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      :root {
-        --primary-glow: #00d4ff;
-        --secondary-glow: #ff00ff;
-        --dark-bg: #0a0a0a;
-        --card-glow: rgba(0, 212, 255, 0.3);
-      }
-      body {
-        background: linear-gradient(
-          135deg,
-          var(--dark-bg) 0%,
-          #1a1a2e 50%,
-          #16213e 100%
-        );
-        font-family: "Rajdhani", sans-serif;
-        color: #ffffff;
-        overflow-x: hidden;
-      }
-      .orbitron {
-        font-family: "Orbitron", monospace;
-      }
-      .navbar {
-        background: rgba(10, 10, 10, 0.95) !important;
-        backdrop-filter: blur(20px);
-        border-bottom: 1px solid rgba(0, 212, 255, 0.3);
-      }
-      .navbar-brand {
-        font-family: "Orbitron", monospace;
-        font-weight: 900;
-        background: linear-gradient(
-          45deg,
-          var(--primary-glow),
-          var(--secondary-glow)
-        );
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-        font-size: 1.8rem;
-      }
-      .hero-section {
-        min-height: 100vh;
-        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><radialGradient id="a" cx="50%" cy="50%"><stop offset="0%" stop-color="%2300d4ff" stop-opacity="0.1"/><stop offset="100%" stop-color="%23ff00ff" stop-opacity="0.05"/></radialGradient></defs><rect width="100%" height="100%" fill="url(%23a)"/></svg>')
-          center/cover;
-        display: flex;
-        align-items: center;
-        position: relative;
-      }
-      .hero-content h1 {
-        font-size: clamp(3rem, 8vw, 6rem);
-        font-weight: 900;
-        background: linear-gradient(45deg, #ffffff, var(--primary-glow));
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-        text-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
-      }
-      .feature-card {
-        background: rgba(20, 20, 46, 0.8);
-        border: 1px solid rgba(0, 212, 255, 0.3);
-        backdrop-filter: blur(10px);
-        transition: all 0.4s ease;
-        position: relative;
-        overflow: hidden;
-      }
-      .feature-card::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: -100%;
-        width: 100%;
-        height: 100%;
-        background: linear-gradient(
-          90deg,
-          transparent,
-          rgba(0, 212, 255, 0.2),
-          transparent
-        );
-        transition: left 0.6s;
-      }
-      .feature-card:hover::before {
-        left: 100%;
-      }
-      .feature-card:hover {
-        transform: translateY(-15px);
-        box-shadow: 0 25px 50px rgba(0, 212, 255, 0.3);
-        border-color: var(--primary-glow);
-      }
-      .tech-stack .badge {
-        background: linear-gradient(
-          45deg,
-          var(--primary-glow),
-          var(--secondary-glow)
-        );
-        border: none;
-        padding: 0.75rem 1.5rem;
-        font-weight: 600;
-      }
-      .portfolio-item {
-        position: relative;
-        height: 300px;
-        overflow: hidden;
-        border-radius: 15px;
-      }
-      .portfolio-item img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform 0.6s ease;
-      }
-      .portfolio-item:hover img {
-        transform: scale(1.1);
-      }
-      .contact-form {
-        background: rgba(20, 20, 46, 0.9);
-        border-radius: 20px;
-        border: 1px solid rgba(0, 212, 255, 0.3);
-      }
-      .btn-glow {
-        background: linear-gradient(
-          45deg,
-          var(--primary-glow),
-          var(--secondary-glow)
-        );
-        border: none;
-        padding: 12px 40px;
-        font-weight: 700;
-        border-radius: 50px;
-        transition: all 0.3s ease;
-        box-shadow: 0 10px 30px rgba(0, 212, 255, 0.4);
-      }
-      .btn-glow:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 20px 40px rgba(0, 212, 255, 0.6);
-      }
-      .floating-particles {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        pointer-events: none;
-        z-index: -1;
-      }
-      .particle {
-        position: absolute;
-        width: 4px;
-        height: 4px;
-        background: var(--primary-glow);
-        border-radius: 50%;
-        animation: float 20s infinite linear;
-      }
-      @keyframes float {
-        0% {
-          transform: translateY(100vh) rotate(0deg);
-          opacity: 0;
-        }
-        10% {
-          opacity: 1;
-        }
-        90% {
-          opacity: 1;
-        }
-        100% {
-          transform: translateY(-100vh) rotate(360deg);
-          opacity: 0;
-        }
-      }
-      @media (max-width: 768px) {
-        .hero-content {
-          text-align: center;
-          padding: 2rem;
-        }
-      }
-    </style>
+    <meta name="theme-color" content="#f3f1e9" />
+    <title>RezgariTech — Worlds with a point of view</title>
+    <link rel="stylesheet" href="showcase.css" />
+    <script src="showcase.js" defer></script>
   </head>
   <body>
-    <!-- Floating Particles -->
-    <div class="floating-particles" id="particles"></div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="RezgariTech home">
+        <img class="wordmark-logo" src="Images/reza-logo.jpeg" alt="" />
+        <span>REZGARI<span class="wordmark-light">TECH</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Selected work <span>01</span></a>
+        <a href="#studio">Studio notes <span>02</span></a>
+        <a href="#partners">Partners <span>03</span></a>
+        <a class="nav-contact" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-      <div class="container">
-        <a class="navbar-brand orbitron" href="#home">Reza Tech</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-            <li class="nav-item">
-              <a class="nav-link" href="#portfolio">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
+    <main id="top">
+      <section class="hero page-wrap" aria-labelledby="hero-title">
+        <div class="hero-kicker">
+          <span class="status-dot" aria-hidden="true"></span>
+          Independent game studio · Almere, NL
         </div>
-      </div>
-    </nav>
+        <div class="hero-title-row">
+          <h1 id="hero-title">Worlds with<br />a <span>point of view.</span></h1>
+          <p class="hero-side-note">
+            We make the systems behind the stories —<br class="desktop-break" />
+            from the first spark to the last detail.
+          </p>
+        </div>
+        <div class="hero-bottom">
+          <p>Games, identities &amp; useful creative frameworks.<br />Built with intent. Made to stay with you.</p>
+          <a class="round-link" href="#work" aria-label="Explore selected work">↓</a>
+          <span class="hero-index">STUDIO INDEX / <span class="current-year">2026</span></span>
+        </div>
+        <div class="hero-rule" aria-hidden="true"><span>MAKE IT MEAN SOMETHING</span><span>REZGARITECH®</span></div>
+      </section>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-6">
-            <div class="hero-content">
-              <h1 class="orbitron display-1 mb-4">Reza Tech</h1>
-              <p class="lead mb-5">
-                Welcome to Reza Tech, where one developer pours heart, code, and
-                creativity into every pixel of indie games that surprise and
-                delight. From atmospheric adventures to mind-bending puzzles, I
-                craft worlds solo—because great games start with a single
-                vision. Dive in, play, and join the journey!
-              </p>
-              <a href="#portfolio" class="btn btn-outline-light btn-lg mb-3"
-                >View Portfolio</a
-              >
+      <section class="work-section page-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / The work</p>
+            <h2 id="work-title">Selected thinking<span class="heading-period">.</span></h2>
+          </div>
+          <p class="section-intro">A living index of the worlds we’re building<br class="desktop-break" /> and the systems that bring them to life.</p>
+        </div>
+
+        <div class="work-tools">
+          <div class="filter-list" role="group" aria-label="Filter work by category">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Everything <span data-count="all"></span></button>
+            <button class="filter-button" type="button" data-filter="world" aria-pressed="false">Game worlds <span data-count="world"></span></button>
+            <button class="filter-button" type="button" data-filter="brand" aria-pressed="false">Brand systems <span data-count="brand"></span></button>
+            <button class="filter-button" type="button" data-filter="playbook" aria-pressed="false">Playbooks <span data-count="playbook"></span></button>
+            <button class="filter-button" type="button" data-filter="framework" aria-pressed="false">Frameworks <span data-count="framework"></span></button>
+          </div>
+          <label class="sort-control" for="sort-order">
+            <span>Sort by</span>
+            <select id="sort-order" aria-label="Sort showcase">
+              <option value="impact">Strategic impact</option>
+              <option value="newest">Recently updated</option>
+              <option value="az">A — Z</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="results-note" id="results-note" aria-live="polite"></p>
+        <div class="carousel-controls" role="group" aria-label="Showcase carousel controls">
+          <span class="carousel-position" id="carousel-position" aria-live="polite">01 / 06</span>
+          <div
+            class="carousel-progress"
+            role="progressbar"
+            aria-label="Carousel position"
+            aria-valuemin="1"
+            aria-valuemax="6"
+            aria-valuenow="1"
+          >
+            <span id="carousel-progress-fill"></span>
+          </div>
+          <button class="carousel-arrow" id="carousel-prev" type="button" aria-label="Previous work" disabled>←</button>
+          <button class="carousel-arrow" id="carousel-next" type="button" aria-label="Next work">→</button>
+        </div>
+        <div
+          class="showcase-grid"
+          id="showcase-grid"
+          role="region"
+          aria-label="Selected studio work"
+          aria-roledescription="carousel"
+          tabindex="0"
+        ></div>
+        <noscript><p class="noscript-note">Turn on JavaScript to explore the studio index.</p></noscript>
+      </section>
+
+      <section class="studio-section" id="studio" aria-labelledby="studio-title">
+        <div class="page-wrap studio-inner">
+          <p class="eyebrow">02 / The studio</p>
+          <div class="studio-copy">
+            <h2 id="studio-title">Small team.<br /><span>Big inner worlds.</span></h2>
+            <div class="studio-aside">
+              <p>RezgariTech is an independent game studio making original experiences with a strong sense of place, character, and craft.</p>
+              <p>We believe good creative systems don’t limit a story. They give it room to become unmistakably itself.</p>
+              <a class="text-link" href="mailto:rezgaritech@gmail.com">Have a good idea? Let’s talk <span aria-hidden="true">↗</span></a>
             </div>
           </div>
-          <div class="col-lg-6 text-center">
-            <div class="portfolio-item"></div>
+          <div class="studio-footer">
+            <span>ALMERE, THE NETHERLANDS</span>
+            <span>INDEPENDENT BY DESIGN</span>
+            <a href="https://github.com/RezgariTech" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Portfolio -->
-    <section id="portfolio" class="py-5">
-      <div class="container">
-        <div class="row text-center mb-5">
-          <div class="col-lg-8 mx-auto">
-            <h2 class="orbitron display-4 mb-4">Featured Projects</h2>
-            <p class="lead">Still in development</p>
+      <section class="partners-section page-wrap" id="partners" aria-labelledby="partners-title">
+        <div class="partners-heading">
+          <div>
+            <p class="eyebrow">03 / Good company</p>
+            <h2 id="partners-title">Better, together<span class="heading-period">.</span></h2>
           </div>
+          <p>Independent ideas grow stronger<br class="desktop-break" /> when good people build together.</p>
         </div>
+        <div class="partner-list">
+          <a class="partner-link" href="https://akhibrowser.com" target="_blank" rel="noopener noreferrer">
+            <img class="partner-logo" src="Images/Partners/akhi.svg" alt="" loading="lazy" decoding="async" />
+            <span class="partner-name">AkhiBrowser.com</span><span class="partner-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="partner-link" href="https://minitoon.games" target="_blank" rel="noopener noreferrer">
+            <img class="partner-logo" src="Images/Partners/minitoon.png" alt="" loading="lazy" decoding="async" />
+            <span class="partner-name">Minitoon.games</span><span class="partner-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="partner-link" href="https://chilledpunks.com" target="_blank" rel="noopener noreferrer">
+            <img class="partner-logo" src="Images/Partners/chilledpunks.png" alt="" loading="lazy" decoding="async" />
+            <span class="partner-name">ChilledPunks.com</span><span class="partner-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="partner-link" href="https://cdgbrands.com" target="_blank" rel="noopener noreferrer">
+            <img class="partner-logo" src="Images/Partners/cdgbrands.png" alt="" loading="lazy" decoding="async" />
+            <span class="partner-name">CDGBrands</span><span class="partner-arrow" aria-hidden="true">✳</span>
+          </a>
+        </div>
+      </section>
 
-        <div class="row g-4">
-          <!-- Project 1 -->
-          <div class="col-lg-4 col-md-6">
-            <div
-              class="portfolio-item rounded-4 shadow-lg overflow-hidden position-relative"
-            >
-              <a
-                href="https://RezgariTech.github.io/pulseguard-nn.html"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img
-                  src="./Images/Pulseguard-NeoNet.png"
-                  alt="FPS Game"
-                  class="img-fluid"
-                />
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="page-wrap contact-inner">
+          <p class="eyebrow">04 / Get in touch</p>
+          <div class="contact-layout">
+            <h2 id="contact-title">Have an idea?<br /><span>Let’s make it real.</span></h2>
+            <div class="contact-copy">
+              <p>For collaborations, questions, or a good conversation about making things that matter.</p>
+              <a class="contact-email" href="mailto:rezgaritech@gmail.com">
+                rezgaritech@gmail.com <span aria-hidden="true">↗</span>
               </a>
-              <div
-                class="position-absolute bottom-0 start-0 end-0 p-4 bg-dark bg-opacity-75 text-white"
-              >
-                <h4>Pulseguard: NeoNet</h4>
-                <p>A rogue like game set in a cyberpunk universe</p>
-              </div>
             </div>
           </div>
+        </div>
+      </section>
+    </main>
 
-          <!-- Project 2 -->
-          <div class="col-lg-4 col-md-6">
-            <div
-              class="portfolio-item rounded-4 shadow-lg overflow-hidden position-relative"
-            >
-              <a
-                href="https://RezgariTech.github.io/pulseguard-nnp.html"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img
-                  src="./Images/PulseGuard-NeoNet-Protocol.png"
-                  alt="FPS Game"
-                  class="img-fluid"
-                />
-              </a>
-              <div
-                class="position-absolute bottom-0 start-0 end-0 p-4 bg-dark bg-opacity-75 text-white"
-              >
-                <h4>PulseGuard: NeoNet Protocol</h4>
-                <p>Dive into the NeoNet. Plug in. Override the Protocol!</p>
-              </div>
+    <footer class="site-footer">
+      <a class="footer-powered" href="https://cdgbrands.com" target="_blank" rel="noopener noreferrer">Powered by <strong>CDGBrands</strong> <span aria-hidden="true">↗</span></a>
+      <span>© <span class="current-year">2026</span> Rezgari Tech</span>
+      <span>KvK 82581509</span>
+    </footer>
+
+    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+      <div class="dialog-shell">
+        <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+        <div class="dialog-cover" id="dialog-cover" aria-hidden="true"></div>
+        <div class="dialog-content">
+          <p class="eyebrow" id="detail-kicker"></p>
+          <h2 id="detail-title"></h2>
+          <p class="dialog-summary" id="detail-summary"></p>
+          <div class="dialog-rule"></div>
+          <div class="dialog-lower">
+            <p class="dialog-body" id="detail-body"></p>
+            <div>
+              <p class="detail-label">In the system</p>
+              <ul class="detail-list" id="detail-list"></ul>
+              <p class="detail-label detail-label-spaced">Focus</p>
+              <div class="detail-tags" id="detail-tags"></div>
             </div>
           </div>
+          <a class="dialog-link" id="detail-link" href="#">Explore the project <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-5">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-8 text-center mb-5">
-            <h2 class="orbitron display-4 mb-4">
-              Want to share idea's or collaborate?
-            </h2>
-            <p class="lead mb-4">Let's discuss it.</p>
-          </div>
-          <div class="col-lg-8 text-center mb-5">
-            <a
-              class="btn btn-outline-primary"
-              href="#"
-              onclick="
-                window.open(
-                  'mailto:Rezgaritech@gmail.com?subject=Inquiry&body=Hello!',
-                  '_blank',
-                );
-                return false;
-              "
-            >
-              <i class="bi bi-envelope"></i> Contact Us
-            </a>
-            <br /><br />
-            <p>Rezgaritech@gmail.com</p>
-          </div>
-        </div>
-        <div class="row mt-5 pt-5 border-top border-secondary">
-          <div class="col-md-6">
-            <h5 class="orbitron">Reza Tech</h5>
-            <p>Almere, Netherlands</p>
-            <p>&copy; 2026 Rezgari Tech. All rights reserved.</p>
-          </div>
-          <div class="col-md-6 text-md-end">
-            <div class="social-links">
-              <a
-                href="https://www.linkedin.com/company/rezgaritech"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-white me-4 fs-3"
-                ><i class="bi bi-linkedin"></i
-              ></a>
-              <a
-                href="https://github.com/RezgariTech"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-white fs-3"
-                ><i class="bi bi-github"></i
-              ></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script>
-      // Smooth scrolling for navigation links
-      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener("click", function (e) {
-          e.preventDefault();
-          const target = document.querySelector(this.getAttribute("href"));
-          if (target) {
-            target.scrollIntoView({ behavior: "smooth", block: "start" });
-          }
-        });
-      });
-
-      // Create floating particles
-      function createParticles() {
-        const particlesContainer = document.getElementById("particles");
-        for (let i = 0; i < 50; i++) {
-          const particle = document.createElement("div");
-          particle.className = "particle";
-          particle.style.left = Math.random() * 100 + "%";
-          particle.style.animationDelay = Math.random() * 20 + "s";
-          particle.style.animationDuration = Math.random() * 10 + 15 + "s";
-          particlesContainer.appendChild(particle);
-        }
-      }
-      createParticles();
-
-      // Navbar background on scroll
-      window.addEventListener("scroll", () => {
-        const navbar = document.querySelector(".navbar");
-        if (window.scrollY > 100) {
-          navbar.style.background = "rgba(10, 10, 10, 0.98)";
-        } else {
-          navbar.style.background = "rgba(10, 10, 10, 0.95)";
-        }
-      });
-    </script>
+    </dialog>
   </body>
 </html>
