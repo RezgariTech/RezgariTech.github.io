@@ -52,7 +52,7 @@ h1 { max-width: 1150px; margin: 50px 0; font-size: clamp(52px, 8.5vw, 118px); li
 .pillar-heading span { color: var(--muted); font: 11px "Courier New", monospace; }
 .pillar-heading h3 { margin: 0; font-size: 26px; }
 .cards { display: grid; gap: 16px; margin-bottom: 65px; }
-.business-cards { grid-template-columns: repeat(3, 1fr); }
+.business-cards { grid-template-columns: repeat(2, 1fr); }
 .consumer-cards { grid-template-columns: repeat(3, 1fr); margin-bottom: 0; }
 .brand-card { display: flex; min-width: 0; flex-direction: column; background: #e8e6dc; }
 .card-logo { display: grid; height: 220px; place-items: center; background: #e0dfd4; }
@@ -65,6 +65,8 @@ h1 { max-width: 1150px; margin: 50px 0; font-size: clamp(52px, 8.5vw, 118px); li
 .together h2, .contact h2 { margin-top: 0; }
 .together-inner div > p, .contact div > p { max-width: 570px; margin: 25px 0 0; font-size: 19px; line-height: 1.5; }
 .together-inner div > p { color: #d3d1c8; }
+.ecosystem-links { margin: 12px 0 0; }
+.ecosystem-links a { text-decoration: underline; text-underline-offset: 3px; }
 .contact { padding-block: 100px; }
 .contact-email { display: inline-block; margin-top: 30px; border-bottom: 1px solid; font-size: clamp(18px, 2.5vw, 30px); font-weight: 700; overflow-wrap: anywhere; }
 .site-footer { padding: 25px 48px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.5; }
