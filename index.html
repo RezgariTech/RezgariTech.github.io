@@ -1,196 +1,88 @@
 <!doctype html>
-<html lang="en">
+<html lang="nl">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="A studio index of worlds, visual systems, playbooks, and creative frameworks by Rezgari Tech."
-    />
-    <meta name="theme-color" content="#f3f1e9" />
-    <title>Rezgari Tech — Worlds with a point of view</title>
-    <link rel="stylesheet" href="showcase.css" />
-    <script src="showcase.js" defer></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Rezgari Tech is een onafhankelijke Nederlandse venture studio voor software, media en merken." />
+    <title>Rezgari Tech — Software, media en merken vanuit Almere</title>
+    <link rel="stylesheet" href="hub.css" />
   </head>
   <body>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Rezgari Tech home">
-        <img class="wordmark-logo" src="Images/reza-logo.jpeg" alt="" />
-        <span>REZGARI <span class="wordmark-light">TECH</span></span>
-      </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#work">Selected work <span>01</span></a>
-        <a href="#studio">Studio notes <span>02</span></a>
-        <a href="#partners">Partners <span>03</span></a>
-        <a class="nav-contact" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+      <a class="wordmark" href="#top"><img src="Images/reza-logo.jpeg" alt="" /> REZGARI <span>TECH</span></a>
+      <nav aria-label="Hoofdnavigatie">
+        <a href="#merken">Onze merken</a>
+        <a href="#samen">Samen sterker</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <div class="language" aria-label="Taal"><span aria-current="page">NL</span><a href="en.html" lang="en" hreflang="en">EN</a></div>
     </header>
 
     <main id="top">
-      <section class="hero page-wrap" aria-labelledby="hero-title">
-        <div class="hero-kicker">
-          <span class="status-dot" aria-hidden="true"></span>
-          Independent game studio · Almere, NL
-        </div>
-        <div class="hero-title-row">
-          <h1 id="hero-title">Worlds with<br />a <span>point of view.</span></h1>
-          <p class="hero-side-note">
-            We make the systems behind the stories —<br class="desktop-break" />
-            from the first spark to the last detail.
-          </p>
-        </div>
+      <section class="hero wrap">
+        <p class="eyebrow"><span class="dot"></span> Onafhankelijke venture studio · Almere, NL</p>
+        <h1>Onafhankelijke software, media en merken vanuit Almere<span class="accent">.</span></h1>
         <div class="hero-bottom">
-          <p>Games, identities &amp; useful creative frameworks.<br />Built with intent. Made to stay with you.</p>
-          <a class="round-link" href="#work" aria-label="Explore selected work">↓</a>
-          <span class="hero-index">STUDIO INDEX / <span class="current-year">2026</span></span>
+          <p>Rezgari Tech is een onafhankelijke Nederlandse venture studio. Wij bedenken, bouwen en schalen onze eigen digitale producten, creatieve platforms en B2B-diensten, en helpen ondernemers hetzelfde te bereiken.</p>
+          <a class="button" href="#merken">Bekijk onze merken <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="hero-rule" aria-hidden="true"><span>MAKE IT MEAN SOMETHING</span><span>REZGARI TECH®</span></div>
+        <div class="hero-rule"><span>GEBOUWD MET EEN IDEE</span><span>REZGARI TECH / ALMERE</span></div>
       </section>
 
-      <section class="work-section page-wrap" id="work" aria-labelledby="work-title">
+      <section class="featured wrap" aria-labelledby="featured-title">
+        <div class="section-top"><p class="eyebrow">01 / Uitgelicht project</p><p>Een wereld uit ons ecosysteem</p></div>
+        <article class="feature-card">
+          <img src="Images/Pulseguard-NeoNet.png" alt="" />
+          <div class="feature-copy">
+            <p class="eyebrow">GAME / PULSEGUARD</p>
+            <h2 id="featured-title">PulseGuard: NeoNet<span class="accent">.</span></h2>
+            <p>Een neon roguelike squad-RPG in een digitaal netwerk.</p>
+            <a class="text-link" href="https://minitoon.games/games/pulseguard-neonet/">Speel op Minitoon Games <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </section>
+
+      <section class="brands wrap" id="merken" aria-labelledby="brands-title">
         <div class="section-heading">
-          <div>
-            <p class="eyebrow">01 / Our partnerships</p>
-            <h2 id="work-title">Our partnered product showcase<span class="heading-period">.</span></h2>
-          </div>
-          <p class="section-intro">Products, worlds, and creative systems<br class="desktop-break" /> from across our partner network.</p>
+          <div><p class="eyebrow">02 / Ons ecosysteem</p><h2 id="brands-title">Merken en diensten.<br />Twee pijlers<span class="accent">.</span></h2></div>
+          <p>Onafhankelijke ideeën, gebouwd voor ondernemers, consumenten en creators.</p>
         </div>
-
-        <div class="work-tools">
-          <div class="filter-list" role="group" aria-label="Filter work by category">
-            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Everything <span data-count="all"></span></button>
-            <button class="filter-button" type="button" data-filter="game" aria-pressed="false">Games <span data-count="game"></span></button>
-            <button class="filter-button" type="button" data-filter="browser" aria-pressed="false">Browser <span data-count="browser"></span></button>
-            <button class="filter-button" type="button" data-filter="music" aria-pressed="false">Music <span data-count="music"></span></button>
-            <button class="filter-button" type="button" data-filter="branding" aria-pressed="false">Brand building <span data-count="branding"></span></button>
-          </div>
-          <label class="sort-control" for="sort-order">
-            <span>Sort by</span>
-            <select id="sort-order" aria-label="Sort showcase">
-              <option value="impact">Strategic impact</option>
-              <option value="newest">Recently updated</option>
-              <option value="az">A — Z</option>
-            </select>
-          </label>
+        <div class="pillar-heading"><span>01</span><h3>Ondernemers en bedrijven</h3></div>
+        <div class="cards business-cards">
+          <article class="brand-card">
+            <div class="card-logo"><img src="Images/Partners/cdgbrands.png" alt="" loading="lazy" /></div>
+            <div class="card-body"><p class="eyebrow">MERKSTRATEGIE</p><h4>CDGBrands</h4><p>Merkstrategie en lanceer-toolkits voor ondernemers.</p><a class="text-link" href="https://cdgbrands.com">Bekijk CDGBrands <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="brand-card">
+            <div class="card-logo reza-mark"><span>R<span class="accent">.</span></span></div>
+            <div class="card-body"><p class="eyebrow">WEBDESIGN</p><h4>Rezgari Tech</h4><p>Conversiegerichte websites en webshops voor ondernemers.</p><a class="text-link" href="mailto:rezgaritech@gmail.com?subject=Webdesign">Vraag naar webdesign <span aria-hidden="true">↗</span></a></div>
+          </article>
         </div>
-
-        <p class="results-note" id="results-note" aria-live="polite"></p>
-        <div class="carousel-controls" role="group" aria-label="Showcase carousel controls">
-          <span class="carousel-position" id="carousel-position" aria-live="polite">01 / 06</span>
-          <div
-            class="carousel-progress"
-            role="progressbar"
-            aria-label="Carousel position"
-            aria-valuemin="1"
-            aria-valuemax="6"
-            aria-valuenow="1"
-          >
-            <span id="carousel-progress-fill"></span>
-          </div>
-          <button class="carousel-arrow" id="carousel-prev" type="button" aria-label="Previous work" disabled>←</button>
-          <button class="carousel-arrow" id="carousel-next" type="button" aria-label="Next work">→</button>
-        </div>
-        <div
-          class="showcase-grid"
-          id="showcase-grid"
-          role="region"
-          aria-label="Selected studio work"
-          aria-roledescription="carousel"
-          tabindex="0"
-        ></div>
-        <noscript><p class="noscript-note">Turn on JavaScript to explore the studio index.</p></noscript>
-      </section>
-
-      <section class="studio-section" id="studio" aria-labelledby="studio-title">
-        <div class="page-wrap studio-inner">
-          <p class="eyebrow">02 / The studio</p>
-          <div class="studio-copy">
-            <h2 id="studio-title">Small team.<br /><span>Big inner worlds.</span></h2>
-            <div class="studio-aside">
-              <p>Rezgari Tech is an independent game studio making original experiences with a strong sense of place, character, and craft.</p>
-              <p>We believe good creative systems don’t limit a story. They give it room to become unmistakably itself.</p>
-              <a class="text-link" href="mailto:rezgaritech@gmail.com">Have a good idea? Let’s talk <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-          <div class="studio-footer">
-            <span>ALMERE, THE NETHERLANDS</span>
-            <span>INDEPENDENT BY DESIGN</span>
-            <a href="https://github.com/RezgariTech" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
-          </div>
+        <div class="pillar-heading"><span>02</span><h3>Consumenten en creators</h3></div>
+        <div class="cards consumer-cards">
+          <article class="brand-card">
+            <div class="card-logo"><img src="Images/Partners/akhi.svg" alt="" loading="lazy" /></div>
+            <div class="card-body"><p class="eyebrow">BROWSER</p><h4>AkhiBrowser</h4><p>Een privacyvriendelijke browser met filtering op je eigen apparaat.</p><a class="text-link" href="https://akhibrowser.com">Bekijk AkhiBrowser <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="brand-card">
+            <div class="card-logo"><img src="Images/Partners/chilledpunks.png" alt="" loading="lazy" /></div>
+            <div class="card-body"><p class="eyebrow">MUZIEK &amp; AUDIO</p><h4>ChilledPunks</h4><p>Een onafhankelijk platenlabel, studio en audiosoftware.</p><a class="text-link" href="https://chilledpunks.com">Bekijk ChilledPunks <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="brand-card">
+            <div class="card-logo"><img src="Images/Partners/minitoon.png" alt="" loading="lazy" /></div>
+            <div class="card-body"><p class="eyebrow">BROWSERGAMES</p><h4>Minitoon Games</h4><p>Browsergames die je direct kunt spelen.</p><a class="text-link" href="https://minitoon.games">Bekijk Minitoon Games <span aria-hidden="true">↗</span></a></div>
+          </article>
         </div>
       </section>
 
-      <section class="partners-section page-wrap" id="partners" aria-labelledby="partners-title">
-        <div class="partners-heading">
-          <div>
-            <p class="eyebrow">03 / Good company</p>
-            <h2 id="partners-title">Better, together<span class="heading-period">.</span></h2>
-          </div>
-          <p>Independent ideas grow stronger<br class="desktop-break" /> when good people build together.</p>
-        </div>
-        <div class="partner-list">
-          <a class="partner-link" href="https://akhibrowser.com" target="_blank" rel="noopener noreferrer">
-            <img class="partner-logo" src="Images/Partners/akhi.svg" alt="" loading="lazy" decoding="async" />
-            <span class="partner-name">AkhiBrowser.com</span><span class="partner-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="partner-link" href="https://minitoon.games" target="_blank" rel="noopener noreferrer">
-            <img class="partner-logo" src="Images/Partners/minitoon.png" alt="" loading="lazy" decoding="async" />
-            <span class="partner-name">Minitoon.games</span><span class="partner-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="partner-link" href="https://chilledpunks.com" target="_blank" rel="noopener noreferrer">
-            <img class="partner-logo" src="Images/Partners/chilledpunks.png" alt="" loading="lazy" decoding="async" />
-            <span class="partner-name">ChilledPunks.com</span><span class="partner-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="partner-link" href="https://cdgbrands.com" target="_blank" rel="noopener noreferrer">
-            <img class="partner-logo" src="Images/Partners/cdgbrands.png" alt="" loading="lazy" decoding="async" />
-            <span class="partner-name">CDGBrands</span><span class="partner-arrow" aria-hidden="true">✳</span>
-          </a>
-        </div>
+      <section class="together" id="samen">
+        <div class="wrap together-inner"><p class="eyebrow">03 / Ons netwerk</p><div><h2>Samen sterker<span class="accent">.</span></h2><p>Onze merken verwijzen naar elkaar, zodat je meer kunt ontdekken van wat we maken.</p></div></div>
       </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="page-wrap contact-inner">
-          <p class="eyebrow">04 / Get in touch</p>
-          <div class="contact-layout">
-            <h2 id="contact-title">Have an idea?<br /><span>Let’s make it real.</span></h2>
-            <div class="contact-copy">
-              <p>For collaborations, questions, or a good conversation about making things that matter.</p>
-              <a class="contact-email" href="mailto:rezgaritech@gmail.com">
-                rezgaritech@gmail.com <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </div>
-        </div>
+      <section class="contact wrap" id="contact">
+        <p class="eyebrow">04 / Contact en pers</p>
+        <div><h2>Een vraag of idee<span class="accent">?</span></h2><p>Voor zakelijke vragen, samenwerkingen en pers.</p><a class="contact-email" href="mailto:rezgaritech@gmail.com">rezgaritech@gmail.com <span aria-hidden="true">↗</span></a></div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <a class="footer-powered" href="https://cdgbrands.com" target="_blank" rel="noopener noreferrer">Powered by <strong>CDGBrands</strong> <span aria-hidden="true">↗</span></a>
-      <span>© <span class="current-year">2026</span> Rezgari Tech</span>
-      <span>KvK 82581509</span>
-    </footer>
-
-    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
-      <div class="dialog-shell">
-        <button class="dialog-close" type="button" aria-label="Close project details">×</button>
-        <div class="dialog-cover" id="dialog-cover" aria-hidden="true"></div>
-        <div class="dialog-content">
-          <p class="eyebrow" id="detail-kicker"></p>
-          <h2 id="detail-title"></h2>
-          <p class="dialog-summary" id="detail-summary"></p>
-          <div class="dialog-rule"></div>
-          <div class="dialog-lower">
-            <p class="dialog-body" id="detail-body"></p>
-            <div>
-              <p class="detail-label">In the system</p>
-              <ul class="detail-list" id="detail-list"></ul>
-              <p class="detail-label detail-label-spaced">Focus</p>
-              <div class="detail-tags" id="detail-tags"></div>
-            </div>
-          </div>
-          <a class="dialog-link" id="detail-link" href="#">Explore the project <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </dialog>
+    <footer class="site-footer"><span>© 2026 Rezgari Tech · KvK 82581509 · Laan der V.O.C. 358, Almere</span></footer>
   </body>
 </html>
