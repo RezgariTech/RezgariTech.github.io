@@ -4,7 +4,6 @@
   --ink: #171815;
   --muted: #65665f;
   --line: #d3d1c8;
-  --acid: #d9ff43;
 }
 
 * { box-sizing: border-box; }
@@ -53,12 +52,11 @@ h1 { max-width: 1150px; margin: 50px 0; font-size: clamp(52px, 8.5vw, 118px); li
 .pillar-heading span { color: var(--muted); font: 11px "Courier New", monospace; }
 .pillar-heading h3 { margin: 0; font-size: 26px; }
 .cards { display: grid; gap: 16px; margin-bottom: 65px; }
-.business-cards { grid-template-columns: repeat(2, 1fr); }
+.business-cards { grid-template-columns: repeat(3, 1fr); }
 .consumer-cards { grid-template-columns: repeat(3, 1fr); margin-bottom: 0; }
 .brand-card { display: flex; min-width: 0; flex-direction: column; background: #e8e6dc; }
 .card-logo { display: grid; height: 220px; place-items: center; background: #e0dfd4; }
 .card-logo img { width: 48%; height: 55%; object-fit: contain; }
-.reza-mark { background: var(--acid); font-size: 100px; font-weight: 700; letter-spacing: -.1em; }
 .card-body { display: flex; min-height: 235px; flex: 1; flex-direction: column; align-items: flex-start; padding: 28px; }
 .card-body h4 { margin: 18px 0 10px; font-size: 30px; }
 .card-body > p:not(.eyebrow) { color: #52534d; line-height: 1.5; }
